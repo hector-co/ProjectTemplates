@@ -1,0 +1,13 @@
+global using FastEndpoints;
+global using FluentValidation;
+global using LanguageExt;
+global using LanguageExt.Common;
+global using Mapster;
+global using Microsoft.AspNetCore.Http;
+global using Microsoft.AspNetCore.Http.HttpResults;
+global using Microsoft.EntityFrameworkCore;
+global using NSwag.Annotations;
+global using Shared.Application;
+global using Shared.Application.Queries;
+global using Shared.Domain;
+global using QueryX;
