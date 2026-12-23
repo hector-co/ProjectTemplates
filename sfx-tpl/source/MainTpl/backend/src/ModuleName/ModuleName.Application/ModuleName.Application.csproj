@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<AssemblyName>ApplicationName.ModuleName.Application</AssemblyName>
+		<RootNamespace>ApplicationName.ModuleName.Application</RootNamespace>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="../../_Shared/Shared.Application/Shared.Application.csproj" />
+		<ProjectReference Include="../ModuleName.Domain/ModuleName.Domain.csproj" />
+	</ItemGroup>
+</Project>

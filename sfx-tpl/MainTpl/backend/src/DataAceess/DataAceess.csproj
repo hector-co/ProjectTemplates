@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<AssemblyName>[[ApplicationName]].DataAceess</AssemblyName>
+		<RootNamespace>[[ApplicationName]].DataAceess</RootNamespace>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="../_Shared/Shared.Infrastructure/Shared.Infrastructure.csproj" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET: Launch Main",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/backend/src/Main/bin/Debug/net10.0/ApplicationName.Main.dll",
+      "cwd": "${workspaceFolder}/backend/src/Main",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5000"
+      },
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "https?://localhost:\\d+",
+        "uriFormat": "http://localhost:5000/scalar"
+      }
+    }
+  ]
+}

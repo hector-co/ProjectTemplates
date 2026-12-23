@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<AssemblyName>[[ApplicationName]].[[ModuleName]].Infrastructure</AssemblyName>
+		<RootNamespace>[[ApplicationName]].[[ModuleName]].Infrastructure</RootNamespace>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Mapster" />
+		<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="../[[ModuleName]].Application/[[ModuleName]].Application.csproj" />
+		<ProjectReference Include="../../_Shared/Shared.Infrastructure/Shared.Infrastructure.csproj" />
+	</ItemGroup>
+</Project>

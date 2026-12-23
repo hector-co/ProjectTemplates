@@ -1,0 +1,22 @@
+version: 1
+exclude: ['**/bin', '**/obj', '**/.git', '**/capture.yaml']
+copyOnly: ['**/*.png']
+template:
+  version: 1
+  inputs:
+    ApplicationName: Name of the new application solution (e.g. SalesPortal)
+    ModuleName: Name of the new module (e.g. SalesPortal)
+  derived:
+    ProjectId: '[[NewGuid()]]'
+  copyOnly: ['**/*.png']
+replacements:
+  - match: ApplicationName
+    expression: ApplicationName
+  - match: ModuleName
+    expression: ModuleName
+  - match: module-name
+    expression: KebabCase(ModuleName)
+    scope: contents
+  - match: moduleName
+    expression: CamelCase(ModuleName)
+    scope: contents
